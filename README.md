@@ -46,4 +46,4 @@ Choose a skill from the catalogue, review its instructions and scripts, then fol
 
 ## Licence
 
-Original contributions are licensed under the [MIT licence](LICENSE). Third-party material retains its own licence and notices; see the individual skill and [ATTRIBUTION.md](ATTRIBUTION.md). The root licence does not replace third-party terms.
+Original contributions are licensed under the [MIT licence](LICENSE). Third-party material retains its own licence and notices; see the individual skill and [ATTRIBUTION.md](ATTRIBUTION.md).
