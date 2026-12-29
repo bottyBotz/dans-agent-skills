@@ -14,6 +14,7 @@ The entries below have not yet been exercised end to end from this repository.
 | [design-flow-auditor](skills/design-flow-auditor/SKILL.md) | Design | Review interface journeys against supplied requirements | Access to design artifacts; no specific design tool required | Generalized from local collection | MIT | Experimental |
 | [goal-setter](skills/goal-setter/SKILL.md) | Agent workflows | Draft and validate clear Codex goals | Python 3.9+; native goal tools only for activation | Local collection | MIT | Experimental |
 | [yeet](skills/yeet/SKILL.md) | Development | Stage, commit, push, and open a pull request when explicitly requested | Git, authenticated GitHub CLI; Avoid AI Writing for writing review | OpenAI skill, locally adapted | Apache-2.0 | Experimental |
+| [audit-silent-regressions](skills/audit-silent-regressions/SKILL.md) | Development | Independent read-only forensic audit for silent regressions, reward hacking, compromised tests, and false verification claims | Git; optional project test/lint tools (sandboxed on untrusted branches); no credentials or network required | Generalized from local collection | MIT | Experimental (synthetic benchmarks) |
 
 ## External skills
 
